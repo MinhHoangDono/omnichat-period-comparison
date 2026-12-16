@@ -1,0 +1,232 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OmniChat: so sánh 2 giai đoạn</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/lcfpr-design-system.css"><style>
+:root{--gap:16px;--card-x:20px;--card-y:16px;--card-pad:var(--card-y) var(--card-x);--card-gap:8px;--list-gap:8px;--label-gap:12px;--title-gap:16px;--label-size:14px;--slide-pad:32px 56px 40px;--good:#047857;--bad:#f04438}
+.slide{padding:var(--slide-pad)}
+.slide::after{left:56px;right:56px}.meta{left:56px;right:56px}
+.eyebrow{font-size:14px;margin-bottom:var(--label-gap)}
+h1.at{font-size:26px;font-weight:700;line-height:1.25;margin:0 0 var(--title-gap);max-width:1160px;letter-spacing:-.01em}
+h1.at em{font-style:normal;font-weight:700;color:var(--accent);background:none;padding:0}
+.row{display:flex;gap:var(--gap)}.col{display:flex;flex-direction:column;gap:var(--gap)}
+.card{padding:var(--card-pad);border-radius:14px;display:flex;flex-direction:column;gap:var(--card-gap)}
+.clabel{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);line-height:1.35}
+.body{font-size:18px;line-height:1.45;color:var(--ink-2)}.body b{color:var(--ink)}
+.stat-pair{display:flex;align-items:baseline;gap:12px}
+.stat-pair .from{font-size:52px;line-height:1;font-weight:800;color:var(--muted)}
+.stat-pair .arr{font-size:36px;color:var(--muted)}
+.stat-pair .stat{font-size:52px;font-weight:800;color:var(--accent);line-height:1}
+.tag{font-size:14px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;white-space:nowrap}
+table{border-collapse:collapse;width:100%}
+th{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:left;padding:0 8px 10px;border-bottom:1px solid var(--line)}
+td{font-size:18px;color:var(--ink-2);padding:10px 8px;border-bottom:1px dashed var(--line);vertical-align:middle}
+td.tn{font-weight:700;color:var(--ink)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.d.good,td.good{color:var(--good)}.d.bad{color:var(--bad)}.d{font-weight:700}
+.sub{font-size:16px;font-weight:400;color:var(--muted)}
+tr.dim td{color:var(--muted)}
+.t1 .bars{width:30%}.t1 td.tn{white-space:nowrap}.t1 td.tn{white-space:nowrap}
+.bar{height:12px;border-radius:3px;margin:3px 0}.bar.a{background:#c1d0f6}.bar.b{background:var(--accent)}
+.lg{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px}.lg.a{background:#c1d0f6}.lg.b{background:var(--accent)}
+.t3 .bars{width:58%}
+.brow{display:flex;align-items:center;gap:8px}.blab{font-size:14px;font-weight:700;color:var(--muted);width:40px}
+.track{flex:1}.bv{font-size:18px;font-weight:700;color:var(--ink);min-width:110px;font-variant-numeric:tabular-nums}.bv i{font-style:normal;font-weight:400;color:var(--muted)}
+.t3 tr.tot td{border-bottom:0;font-weight:800}.tv{font-size:28px;font-weight:800;color:var(--accent)}
+.t3 tr.hl{background:var(--soft)}
+ul.bl{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:var(--list-gap)}
+ul.bl li{font-size:18px;line-height:1.45;color:var(--ink-2);padding-left:20px;position:relative}
+ul.bl li::before{content:'';position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:var(--accent)}
+ul.bl li b{color:var(--ink)}
+.t2{table-layout:fixed;flex:1}
+.t2 th{padding:0 12px 10px}.t2 td.tn{width:150px;font-size:22px}
+.t2 td.mx{padding:12px;border:1px solid var(--line);background:var(--card)}
+.pair{display:flex;align-items:baseline;gap:10px}
+.pair .from{font-size:28px;font-weight:800;color:var(--muted)}.pair .arr{font-size:18px;color:var(--muted)}.pair .to{font-size:28px;font-weight:800;color:var(--ink)}
+.mx .dl{font-size:18px;font-weight:700;margin-top:2px}
+.mx.good .dl{color:var(--good)}.mx.bad .dl{color:var(--bad)}
+.mx.good{background:#f0fdf7}.mx.bad{background:#fff5f4}
+.mx.na .dl,.mx.na .pair *{color:var(--muted)}.mx.na .dl{font-weight:400;font-size:16px}
+.mx .ns{font-size:16px;color:var(--muted);margin-top:2px}
+
+body.present .nav{opacity:.35}
+@media print{body{background:#fff!important}.nav{display:none!important}.slide{margin:0!important;border-radius:0!important;box-shadow:none!important;page-break-after:always!important}}
+</style></head><body><div class="deck">
+<section class="slide" id="s1" data-slide="1">
+<div class="eyebrow">01 · Phương pháp phân tích chat</div>
+<h1 class="at">Phương pháp: so sánh hai giai đoạn có quy mô tương đương, <em>200 và 206</em> phiên chat ban ngày</h1>
+<div class="row" style="gap:var(--gap);flex:1;min-height:0">
+  <div class="card" style="flex:1;background:var(--card);justify-content:center">
+    <div class="clabel">Giai đoạn 1 (GĐ1)</div>
+    <div class="stat-pair"><span class="from" style="color:var(--ink)">16/11 – 29/11</span></div>
+    <div class="body"><b>200</b> phiên chat ban ngày · trước điều chỉnh chuyển line</div>
+  </div>
+  <div class="card" style="flex:1;background:var(--soft);justify-content:center">
+    <div class="clabel">Giai đoạn 2 (GĐ2)</div>
+    <div class="stat-pair"><span class="stat">30/11 – 13/12</span></div>
+    <div class="body"><b>206</b> phiên chat ban ngày · sau điều chỉnh chuyển line</div>
+  </div>
+</div>
+<div class="clabel" style="margin-top:8px">Cách đọc số liệu</div>
+<div class="row">
+  <div class="card" style="flex:1">
+    <div class="clabel">Phiên chat ban ngày</div>
+    <div class="body"><b>Toàn bộ số liệu chỉ lấy ban ngày</b> (ca 08:00–22:00). Phiên chat ban đêm không tính.</div>
+  </div>
+  <div class="card" style="flex:1">
+    <div class="clabel">SLA phản hồi</div>
+    <div class="body">85% phiên chat được trả lời trong số phút này. Càng thấp càng tốt.</div>
+  </div>
+  <div class="card" style="flex:1">
+    <div class="clabel">Bị bỏ dở</div>
+    <div class="body">Khách ngừng nhắn tin trong lúc một đội đang phụ trách.</div>
+  </div>
+  <div class="card" style="flex:1">
+    <div class="clabel">Line</div>
+    <div class="body">Line 1 là đội nhận đầu tiên. Line 2, line 3+ là các đội nhận tiếp theo sau khi chuyển line.</div>
+  </div>
+</div>
+<div class="meta"><span class="num">01 / 05</span></div>
+</section>
+<section class="slide" id="s2" data-slide="2">
+<div class="eyebrow">02 · SLA phản hồi</div>
+<h1 class="at">SLA phản hồi chung nhanh hơn <em>3,3 phút</em> (12,8 → 9,5 phút), và đội nhận cuối nào cũng nhanh hơn</h1>
+<div class="row" style="flex:1;min-height:0">
+  <div class="col" style="width:330px">
+    <div class="card statcard">
+      <div class="clabel">SLA phản hồi chung</div>
+      <div class="stat-pair"><span class="from">12,8</span><span class="arr">→</span><span class="stat">9,5</span></div>
+      <div class="body">phút · nhanh hơn <b>3,3 phút</b> (−26%)</div>
+    </div>
+    <div class="card" style="flex:1">
+      <div class="clabel">Kết luận</div>
+      <div class="body">Mỗi đội nhanh hơn <b>0,5–1,3 phút</b>. Mức giảm chung lớn hơn vì DSCM, đội chậm nhất, chỉ nhận cuối <b>24%</b> phiên chat thay vì <b>38%</b>.</div>
+    </div>
+  </div>
+  <div class="col" style="flex:1;min-width:0">
+    <div class="clabel">SLA phản hồi theo đội nhận cuối (phút, càng thấp càng tốt): 85% phiên chat được trả lời trong vòng số phút này</div>
+    <table class="t1">
+      <thead><tr><th>Đội nhận cuối</th><th class="n">Phiên GĐ1</th><th class="n">Phiên GĐ2</th><th class="bars"><span class="lg a"></span>GĐ1 &nbsp;<span class="lg b"></span>GĐ2</th><th class="n">GĐ1</th><th class="n">GĐ2</th><th class="n">Chênh</th></tr></thead>
+      <tbody><tr class="">
+      <td class="tn">DSCM</td>
+      <td class="n">77</td><td class="n">50</td>
+      <td class="bars"><div class="bar a" style="width:86.4%"></div><div class="bar b" style="width:81.2%"></div></td>
+      <td class="n">21,6</td><td class="n">20,3</td>
+      <td class="n d good">−1,3</td></tr><tr class="">
+      <td class="tn">Bác sĩ 247</td>
+      <td class="n">40</td><td class="n">54</td>
+      <td class="bars"><div class="bar a" style="width:30.0%"></div><div class="bar b" style="width:27.2%"></div></td>
+      <td class="n">7,5</td><td class="n">6,8</td>
+      <td class="n d good">−0,7</td></tr><tr class="">
+      <td class="tn">Sales Thuốc</td>
+      <td class="n">44</td><td class="n">53</td>
+      <td class="bars"><div class="bar a" style="width:43.2%"></div><div class="bar b" style="width:38.8%"></div></td>
+      <td class="n">10,8</td><td class="n">9,7</td>
+      <td class="n d good">−1,1</td></tr><tr class="">
+      <td class="tn">Không có line</td>
+      <td class="n">23</td><td class="n">37</td>
+      <td class="bars"><div class="bar a" style="width:14.4%"></div><div class="bar b" style="width:12.4%"></div></td>
+      <td class="n">3,6</td><td class="n">3,1</td>
+      <td class="n d good">−0,5</td></tr><tr class="dim">
+      <td class="tn">247 <span class="tag">ít phiên chat</span></td>
+      <td class="n">6</td><td class="n">7</td>
+      <td class="bars"><div class="bar a" style="width:67.2%"></div><div class="bar b" style="width:66.4%"></div></td>
+      <td class="n">16,8</td><td class="n">16,6</td>
+      <td class="n d good">−0,2</td></tr><tr class="dim"><td class="tn">Khác <span class="tag">ít phiên chat</span></td><td class="n">10</td><td class="n">5</td><td class="bars"></td><td class="n">–</td><td class="n">–</td><td class="n">–</td></tr></tbody>
+    </table>
+  </div>
+</div><div class="meta"><span class="num">02 / 05</span></div></section>
+<section class="slide" id="s3" data-slide="3">
+<div class="eyebrow">03 · SLA theo đội và line</div>
+<h1 class="at">Sales Thuốc ở line 2 nhanh hơn hẳn (<em>12,8 → 5,4 phút</em>), trong khi DSCM ở line 1 chậm hơn (15,1 → 20,3 phút)</h1>
+<div class="clabel" style="margin-bottom:8px">SLA phản hồi (phút) theo đội và line, từ GĐ1 sang GĐ2. Ô dưới 10 phiên chat không đủ để kết luận.</div>
+<table class="t2">
+  <thead><tr><th>Đội</th><th>Line 1</th><th>Line 2</th><th>Line 3+</th></tr></thead>
+  <tbody><tr><td class="tn">DSCM</td><td class="mx bad"><div class="pair"><span class="from">15,1</span><span class="arr">→</span><span class="to">20,3</span></div><div class="dl">+5,2 phút</div><div class="ns">42 → 28 phiên chat</div></td><td class="mx good"><div class="pair"><span class="from">21,6</span><span class="arr">→</span><span class="to">16,8</span></div><div class="dl">−4,8 phút</div><div class="ns">47 → 21 phiên chat</div></td><td class="mx bad"><div class="pair"><span class="from">10,2</span><span class="arr">→</span><span class="to">12,5</span></div><div class="dl">+2,3 phút</div><div class="ns">15 → 14 phiên chat</div></td></tr><tr><td class="tn">Sales Thuốc</td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">2 → 1 phiên chat</div></td><td class="mx good"><div class="pair"><span class="from">12,8</span><span class="arr">→</span><span class="to">5,4</span></div><div class="dl">−7,4 phút</div><div class="ns">32 → 54 phiên chat</div></td><td class="mx good"><div class="pair"><span class="from">24,6</span><span class="arr">→</span><span class="to">4,7</span></div><div class="dl">−19,9 phút</div><div class="ns">12 → 11 phiên chat</div></td></tr><tr><td class="tn">Bác sĩ 247</td><td class="mx good"><div class="pair"><span class="from">4,4</span><span class="arr">→</span><span class="to">3,6</span></div><div class="dl">−0,8 phút</div><div class="ns">47 → 55 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">8,5</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">8 → 10 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">0 → 2 phiên chat</div></td></tr><tr><td class="tn">247</td><td class="mx bad"><div class="pair"><span class="from">2,5</span><span class="arr">→</span><span class="to">3,8</span></div><div class="dl">+1,3 phút</div><div class="ns">29 → 34 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">2 → 0 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">2 → 1 phiên chat</div></td></tr></tbody>
+</table><div class="meta"><span class="num">03 / 05</span></div></section>
+<section class="slide" id="s4" data-slide="4">
+<div class="eyebrow">04 · Phiên chat bị bỏ dở</div>
+<h1 class="at">Phiên chat bị bỏ dở giảm <em>15</em> (52 → 37), tỷ lệ giảm từ 26,0% xuống 18,0%</h1>
+<div class="row" style="flex:1;min-height:0;gap:var(--gap);flex-wrap:wrap;align-content:stretch">
+  <div class="card" style="flex:1 1 calc(50% - 8px);justify-content:center">
+    <div class="clabel">Số phiên chat bị bỏ dở</div>
+    <div class="stat-pair"><span class="from">52</span><span class="arr">→</span><span class="stat">37</span></div>
+    <div class="body">GĐ1 → GĐ2 · ít hơn <b>15 phiên chat</b>, dù tổng phiên chat ban ngày tăng từ 200 lên 206</div>
+  </div>
+  <div class="card" style="flex:1 1 calc(50% - 8px);justify-content:center">
+    <div class="clabel">Tỷ lệ trên toàn bộ phiên chat</div>
+    <div class="stat-pair"><span class="from">26,0%</span><span class="arr">→</span><span class="stat">18,0%</span></div>
+    <div class="body">52/200 → 37/206 · giảm <b>8,0 điểm %</b></div>
+  </div>
+  <div class="card" style="flex:1 1 100%;justify-content:center">
+    <div class="clabel">Tỷ lệ trên phiên chat có chuyển line</div>
+    <div class="stat-pair"><span class="from">51,5%</span><span class="arr">→</span><span class="stat">40,2%</span></div>
+    <div class="body">52/101 → 37/92 · giảm <b>11,3 điểm %</b>. Phiên chat không chuyển line không có dữ liệu bị bỏ dở.</div>
+  </div>
+</div>
+<div class="meta"><span class="num">04 / 05</span></div></section>
+<section class="slide" id="s5" data-slide="5">
+<div class="eyebrow">05 · Đội nhận cuối</div>
+<h1 class="at">Sau điều chỉnh chuyển line, DSCM nhận cuối giảm <em>38,5% → 24,3%</em> (−27 phiên chat); Bác sĩ 247 và Sales Thuốc nhận thêm</h1>
+<div class="row" style="flex:1;min-height:0">
+  <div class="col" style="width:330px">
+    <div class="card" style="flex:1">
+      <div class="clabel">Điều chỉnh chuyển line</div>
+      <ul class="bl">
+        <li><b>Huấn luyện Bác sĩ 247</b> (BS247).</li>
+        <li><b>Quy tắc chuyển line phù hợp cho Sales Thuốc</b>.</li>
+      </ul>
+      <div class="body" style="margin-top:auto">Kết quả: DSCM nhận cuối ít hơn 27 phiên chat; Bác sĩ 247 nhiều hơn 14 và Sales Thuốc nhiều hơn 9. Phiên chat không có line cũng tăng 14, cần theo dõi.</div>
+    </div>
+    <div class="card statcard">
+      <div class="clabel">DSCM nhận cuối</div>
+      <div class="stat-pair"><span class="from">77</span><span class="arr">→</span><span class="stat">50</span></div>
+      <div class="body">phiên chat · giảm rõ rệt, không phải dao động ngẫu nhiên</div>
+    </div>
+  </div>
+  <div class="col" style="flex:1;min-width:0">
+    <div class="clabel">Tỷ trọng đội nhận cuối trên phiên chat ban ngày (GĐ1: 200, GĐ2: 206); trong ngoặc là số phiên chat</div>
+    <table class="t3">
+      <thead><tr><th>Đội</th><th class="bars">Tỷ trọng</th><th class="n">Chênh</th></tr></thead>
+      <tbody><tr class="hl"><td class="tn">DSCM</td>
+      <td class="bars">
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:85.6%"></div></div><span class="bv">38,5% <i>(77)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:53.9%"></div></div><span class="bv">24,3% <i>(50)</i></span></div>
+      </td>
+      <td class="n d">−14,2 điểm %<br><span class="sub">−27 phiên chat</span></td></tr><tr class="hl"><td class="tn">Bác sĩ 247</td>
+      <td class="bars">
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:44.4%"></div></div><span class="bv">20,0% <i>(40)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:58.3%"></div></div><span class="bv">26,2% <i>(54)</i></span></div>
+      </td>
+      <td class="n d">+6,2 điểm %<br><span class="sub">+14 phiên chat</span></td></tr><tr class="hl"><td class="tn">Sales Thuốc</td>
+      <td class="bars">
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:48.9%"></div></div><span class="bv">22,0% <i>(44)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:57.2%"></div></div><span class="bv">25,7% <i>(53)</i></span></div>
+      </td>
+      <td class="n d">+3,7 điểm %<br><span class="sub">+9 phiên chat</span></td></tr><tr class=""><td class="tn">Không có line</td>
+      <td class="bars">
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:25.6%"></div></div><span class="bv">11,5% <i>(23)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:39.9%"></div></div><span class="bv">18,0% <i>(37)</i></span></div>
+      </td>
+      <td class="n d">+6,5 điểm %<br><span class="sub">+14 phiên chat</span></td></tr><tr class=""><td class="tn">247</td>
+      <td class="bars">
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:6.7%"></div></div><span class="bv">3,0% <i>(6)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:7.6%"></div></div><span class="bv">3,4% <i>(7)</i></span></div>
+      </td>
+      <td class="n d">+0,4 điểm %<br><span class="sub">+1 phiên chat</span></td></tr><tr class=""><td class="tn">Khác (Vaccine, BS LAB)</td>
+      <td class="bars">
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:11.1%"></div></div><span class="bv">5,0% <i>(10)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:5.4%"></div></div><span class="bv">2,4% <i>(5)</i></span></div>
+      </td>
+      <td class="n d">−2,6 điểm %<br><span class="sub">−5 phiên chat</span></td></tr></tbody>
+    </table>
+  </div>
+</div><div class="meta"><span class="num">05 / 05</span></div></section>
+</div>
+<nav class="nav"><button id="prevBtn" title="Slide trước (←)">←</button><span class="count" id="slideCount">1 / 1</span><button id="nextBtn" title="Slide tiếp (→)">→</button><span class="mode" title="Nhấn P để bật/tắt trình chiếu">Phím P: trình chiếu</span></nav>
+<script>(function(){const slides=Array.from(document.querySelectorAll('.slide'));const c=document.getElementById('slideCount');let i=0;
+function upd(){c.textContent=(i+1)+' / '+slides.length}
+function go(n){if(n<0||n>=slides.length)return;i=n;if(document.body.classList.contains('present')){slides.forEach((s,k)=>s.classList.toggle('active',k===i))}else{slides[i].scrollIntoView({behavior:'smooth',block:'center'})}upd()}
+function tp(){document.body.classList.toggle('present');if(document.body.classList.contains('present')){slides.forEach((s,k)=>s.classList.toggle('active',k===i))}else{slides.forEach(s=>s.classList.remove('active'));slides[i].scrollIntoView({block:'center'})}}
+addEventListener('keydown',e=>{if(['ArrowRight','PageDown','Space'].includes(e.code)){e.preventDefault();go(i+1)}else if(['ArrowLeft','PageUp','Backspace'].includes(e.code)){e.preventDefault();go(i-1)}else if(e.code==='KeyP'){e.preventDefault();tp()}else if(e.code==='Home'){e.preventDefault();go(0)}else if(e.code==='End'){e.preventDefault();go(slides.length-1)}});
+document.getElementById('prevBtn').onclick=()=>go(i-1);document.getElementById('nextBtn').onclick=()=>go(i+1);upd()})();</script>
+<script src="./assets/lc-deck-fit.js"></script></body></html>
