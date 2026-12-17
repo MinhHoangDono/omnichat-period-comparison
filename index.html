@@ -53,24 +53,24 @@ body.present .nav{opacity:.35}
 </style></head><body><div class="deck">
 <section class="slide" id="s1" data-slide="1">
 <div class="eyebrow">01 · Phương pháp phân tích chat</div>
-<h1 class="at">Phương pháp: so sánh hai giai đoạn có quy mô tương đương, <em>212 và 204</em> phiên chat ban ngày</h1>
+<h1 class="at">Phương pháp: so sánh hai giai đoạn có quy mô tương đương, <em>206 và 200</em> phiên chat ban ngày</h1>
 <div class="row" style="gap:var(--gap);flex:1;min-height:0">
   <div class="card" style="flex:1;background:var(--card);justify-content:center">
     <div class="clabel">Giai đoạn 1 (GĐ1)</div>
     <div class="stat-pair"><span class="from" style="color:var(--ink)">16/11 – 29/11</span></div>
-    <div class="body"><b>212</b> phiên chat ban ngày · trước điều chỉnh chuyển line</div>
+    <div class="body"><b>206</b> phiên chat ban ngày · trước điều chỉnh chuyển line</div>
   </div>
   <div class="card" style="flex:1;background:var(--soft);justify-content:center">
     <div class="clabel">Giai đoạn 2 (GĐ2)</div>
     <div class="stat-pair"><span class="stat">30/11 – 13/12</span></div>
-    <div class="body"><b>204</b> phiên chat ban ngày · sau điều chỉnh chuyển line</div>
+    <div class="body"><b>200</b> phiên chat ban ngày · sau điều chỉnh chuyển line</div>
   </div>
 </div>
 <div class="clabel" style="margin-top:8px">Cách đọc số liệu</div>
 <div class="row">
   <div class="card" style="flex:1">
     <div class="clabel">Phiên chat ban ngày</div>
-    <div class="body"><b>Toàn bộ số liệu chỉ lấy ban ngày</b> (ca 08:00–22:00). Phiên chat ban đêm không tính.</div>
+    <div class="body"><b>Toàn bộ số liệu chỉ lấy ban ngày</b> (ca 08:00–22:00). Phiên chat ban đêm không tính. PID có team session mở 22:00–07:59 bị loại cả PID (GĐ1: 6, GĐ2: 4).</div>
   </div>
   <div class="card" style="flex:1">
     <div class="clabel">SLA phản hồi</div>
@@ -89,7 +89,7 @@ body.present .nav{opacity:.35}
 </section>
 <section class="slide" id="s2" data-slide="2">
 <div class="eyebrow">02 · SLA phản hồi</div>
-<h1 class="at">SLA phản hồi chung nhanh hơn <em>0,5 phút</em> (2,7 → 2,2 phút); Sales Thuốc nhanh hơn 0,7 phút, DSCM chậm hơn 0,1 phút</h1>
+<h1 class="at">SLA phản hồi chung nhanh hơn <em>0,5 phút</em> (2,7 → 2,2 phút); Sales Thuốc nhanh hơn 0,6 phút, DSCM chậm hơn 0,4 phút</h1>
 <div class="row" style="flex:1;min-height:0">
   <div class="col" style="width:330px">
     <div class="card statcard">
@@ -99,7 +99,7 @@ body.present .nav{opacity:.35}
     </div>
     <div class="card" style="flex:1">
       <div class="clabel">Kết luận</div>
-      <div class="body">DSCM vẫn là đội có SLA chậm nhất trong ba đội chính (5,4 phút) và nhận cuối <b>26%</b> phiên chat, thay vì <b>39%</b>. Bác sĩ 247 nhanh hơn <b>0,2 phút</b>, Sales Thuốc nhanh hơn <b>0,7 phút</b>.</div>
+      <div class="body">DSCM vẫn là đội có SLA chậm nhất trong ba đội chính (5,4 phút) và nhận cuối <b>27%</b> phiên chat, thay vì <b>39%</b>. Bác sĩ 247 nhanh hơn <b>0,2 phút</b>, Sales Thuốc nhanh hơn <b>0,6 phút</b>.</div>
     </div>
   </div>
   <div class="col" style="flex:1;min-width:0">
@@ -107,10 +107,10 @@ body.present .nav{opacity:.35}
     <table class="t1 t1b">
       <thead><tr><th>Đội nhận cuối</th><th class="n">Phiên GĐ1</th><th class="n">Phiên GĐ2</th><th class="n">Phiên chênh lệch</th><th class="n">SLA GĐ1</th><th class="n">SLA GĐ2</th><th class="n">SLA chênh lệch</th></tr></thead>
       <tbody>
-      <tr><td class="tn">DSCM</td><td class="n">82</td><td class="n">54</td><td class="n dd">−28</td><td class="n">5,3</td><td class="n">5,4</td><td class="n d bad">+0,1</td></tr>
+      <tr><td class="tn">DSCM</td><td class="n">80</td><td class="n">54</td><td class="n dd">−26</td><td class="n">5,0</td><td class="n">5,4</td><td class="n d bad">+0,4</td></tr>
       <tr><td class="tn">Bác sĩ 247</td><td class="n">53</td><td class="n">73</td><td class="n dd">+20</td><td class="n">2,0</td><td class="n">1,8</td><td class="n d good">−0,2</td></tr>
-      <tr><td class="tn">Sales Thuốc</td><td class="n">53</td><td class="n">64</td><td class="n dd">+11</td><td class="n">2,4</td><td class="n">1,7</td><td class="n d good">−0,7</td></tr>
-      <tr class="dim"><td class="tn">247 <span class="tag">ít phiên chat</span></td><td class="n">11</td><td class="n">7</td><td class="n dd">−4</td><td class="n">2,3</td><td class="n">7,0</td><td class="n d bad">+4,7</td></tr>
+      <tr><td class="tn">Sales Thuốc</td><td class="n">51</td><td class="n">60</td><td class="n dd">+9</td><td class="n">2,4</td><td class="n">1,8</td><td class="n d good">−0,6</td></tr>
+      <tr class="dim"><td class="tn">247 <span class="tag">ít phiên chat</span></td><td class="n">9</td><td class="n">7</td><td class="n dd">−2</td><td class="n">2,3</td><td class="n">7,0</td><td class="n d bad">+4,7</td></tr>
       <tr class="dim"><td class="tn">Khác <span class="tag">ít phiên chat</span></td><td class="n">13</td><td class="n">6</td><td class="n dd">−7</td><td class="n">–</td><td class="n">–</td><td class="n">–</td></tr>
       </tbody>
     </table>
@@ -118,26 +118,26 @@ body.present .nav{opacity:.35}
 </div><div class="meta"><span class="num">02 / 05</span></div></section>
 <section class="slide" id="s3" data-slide="3">
 <div class="eyebrow">03 · SLA theo đội và line</div>
-<h1 class="at">Sales Thuốc ở line 2 nhanh hơn hẳn (<em>2,7 → 1,6 phút</em>), còn DSCM ở line 1 chậm hơn rõ (4,4 → 7,9 phút)</h1>
-<div class="clabel" style="margin-bottom:8px">Trung bình SLA phản hồi (phút) theo đội và line, tính trên 85% phiên chat nhanh nhất; từ GĐ1 sang GĐ2. Ô dưới 10 phiên chat không đủ để kết luận.</div>
+<h1 class="at">Sales Thuốc ở line 2 nhanh hơn hẳn (<em>2,7 → 1,6 phút</em>), còn DSCM ở line 1 chậm hơn rõ (4,1 → 8,1 phút)</h1>
+<div class="clabel" style="margin-bottom:8px">Trung bình SLA phản hồi (phút) theo đội và line, tính trên 85% phiên chat nhanh nhất; từ GĐ1 sang GĐ2. Ô dưới 10 phiên chat không đủ để kết luận. Sales Thuốc line 3+ không so sánh trực tiếp: GĐ2 chỉ còn 13 phản hồi sau khi loại PID có chat qua đêm.</div>
 <table class="t2">
   <thead><tr><th>Đội</th><th>Line 1</th><th>Line 2</th><th>Line 3+</th></tr></thead>
-  <tbody><tr><td class="tn">DSCM</td><td class="mx bad"><div class="pair"><span class="from">4,4</span><span class="arr">→</span><span class="to">7,9</span></div><div class="dl">+3,5 phút</div><div class="ns">46 → 36 phiên chat</div></td><td class="mx bad"><div class="pair"><span class="from">5,4</span><span class="arr">→</span><span class="to">5,9</span></div><div class="dl">+0,5 phút</div><div class="ns">50 → 20 phiên chat</div></td><td class="mx bad"><div class="pair"><span class="from">2,8</span><span class="arr">→</span><span class="to">4,1</span></div><div class="dl">+1,3 phút</div><div class="ns">23 → 22 phiên chat</div></td></tr><tr><td class="tn">Sales Thuốc</td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">0 → 0 phiên chat</div></td><td class="mx good"><div class="pair"><span class="from">2,7</span><span class="arr">→</span><span class="to">1,6</span></div><div class="dl">−1,1 phút</div><div class="ns">44 → 66 phiên chat</div></td><td class="mx bad"><div class="pair"><span class="from">3,2</span><span class="arr">→</span><span class="to">6,1</span></div><div class="dl">+2,9 phút</div><div class="ns">17 → 19 phiên chat</div></td></tr><tr><td class="tn">Bác sĩ 247</td><td class="mx bad"><div class="pair"><span class="from">1,4</span><span class="arr">→</span><span class="to">1,6</span></div><div class="dl">+0,2 phút</div><div class="ns">71 → 84 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">2,8</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">7 → 12 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">2 → 6 phiên chat</div></td></tr><tr><td class="tn">247</td><td class="mx good"><div class="pair"><span class="from">1,0</span><span class="arr">→</span><span class="to">0,6</span></div><div class="dl">−0,4 phút</div><div class="ns">38 → 42 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">4 → 0 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">4 → 1 phiên chat</div></td></tr></tbody>
+  <tbody><tr><td class="tn">DSCM</td><td class="mx bad"><div class="pair"><span class="from">4,1</span><span class="arr">→</span><span class="to">8,1</span></div><div class="dl">+4,0 phút</div><div class="ns">45 → 35 phiên chat</div></td><td class="mx bad"><div class="pair"><span class="from">4,5</span><span class="arr">→</span><span class="to">6,4</span></div><div class="dl">+1,9 phút</div><div class="ns">47 → 18 phiên chat</div></td><td class="mx bad"><div class="pair"><span class="from">1,9</span><span class="arr">→</span><span class="to">4,0</span></div><div class="dl">+2,1 phút</div><div class="ns">18 → 21 phiên chat</div></td></tr><tr><td class="tn">Sales Thuốc</td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">0 → 0 phiên chat</div></td><td class="mx good"><div class="pair"><span class="from">2,7</span><span class="arr">→</span><span class="to">1,6</span></div><div class="dl">−1,1 phút</div><div class="ns">43 → 64 phiên chat</div></td><td class="mx good"><div class="pair"><span class="from">3,4</span><span class="arr">→</span><span class="to">2,5</span></div><div class="dl">−0,9 phút</div><div class="ns">15 → 13 phiên chat</div></td></tr><tr><td class="tn">Bác sĩ 247</td><td class="mx bad"><div class="pair"><span class="from">1,4</span><span class="arr">→</span><span class="to">1,6</span></div><div class="dl">+0,2 phút</div><div class="ns">70 → 82 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">2,8</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">7 → 12 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">1 → 6 phiên chat</div></td></tr><tr><td class="tn">247</td><td class="mx good"><div class="pair"><span class="from">0,9</span><span class="arr">→</span><span class="to">0,6</span></div><div class="dl">−0,3 phút</div><div class="ns">36 → 41 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">4 → 0 phiên chat</div></td><td class="mx na"><div class="pair"><span class="from">–</span><span class="arr">→</span><span class="to">–</span></div><div class="dl">Ít phiên chat, chưa đủ để kết luận</div><div class="ns">0 → 0 phiên chat</div></td></tr></tbody>
 </table><div class="meta"><span class="num">03 / 05</span></div></section>
 <section class="slide" id="s4" data-slide="4">
 <div class="eyebrow">04 · Phiên chat bị bỏ dở</div>
-<h1 class="at">Phiên chat bị bỏ dở giảm <em>21</em> (62 → 41), tỷ lệ giảm từ 29,2% xuống 20,1%</h1>
+<h1 class="at">Phiên chat bị bỏ dở giảm <em>19</em> (58 → 39), tỷ lệ giảm từ 28,2% xuống 19,5%</h1>
 <div class="row" style="flex:1;min-height:0">
   <div class="col" style="width:440px">
     <div class="card" style="flex:1;justify-content:center">
       <div class="clabel">Số phiên chat bị bỏ dở</div>
-      <div class="stat-pair"><span class="from">62</span><span class="arr">→</span><span class="stat">41</span></div>
-      <div class="body">GĐ1 → GĐ2 · ít hơn <b>21 phiên chat</b>, trên tổng phiên chat ban ngày 212 → 204</div>
+      <div class="stat-pair"><span class="from">58</span><span class="arr">→</span><span class="stat">39</span></div>
+      <div class="body">GĐ1 → GĐ2 · ít hơn <b>19 phiên chat</b>, trên tổng phiên chat ban ngày 206 → 200</div>
     </div>
     <div class="card" style="flex:1;justify-content:center">
       <div class="clabel">Tỷ lệ trên toàn bộ phiên chat</div>
-      <div class="stat-pair"><span class="from">29,2%</span><span class="arr">→</span><span class="stat">20,1%</span></div>
-      <div class="body">62/212 → 41/204 · giảm <b>9,1 điểm %</b></div>
+      <div class="stat-pair"><span class="from">28,2%</span><span class="arr">→</span><span class="stat">19,5%</span></div>
+      <div class="body">58/206 → 39/200 · giảm <b>8,7 điểm %</b></div>
     </div>
   </div>
   <div class="col" style="flex:1;min-width:0">
@@ -147,11 +147,11 @@ body.present .nav{opacity:.35}
       <tbody>
       <tr><td class="tn">Sales Thuốc</td><td class="bars"><div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:100.0%"></div></div><span class="bv">29</span></div><div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:79.3%"></div></div><span class="bv">23</span></div></td><td class="n d good">−6</td></tr>
       <tr><td class="tn">DSCM</td><td class="bars"><div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:75.9%"></div></div><span class="bv">22</span></div><div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:37.9%"></div></div><span class="bv">11</span></div></td><td class="n d good">−11</td></tr>
-      <tr><td class="tn">247</td><td class="bars"><div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:27.6%"></div></div><span class="bv">8</span></div><div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:13.8%"></div></div><span class="bv">4</span></div></td><td class="n d good">−4</td></tr>
+      <tr><td class="tn">247</td><td class="bars"><div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:13.8%"></div></div><span class="bv">4</span></div><div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:6.9%"></div></div><span class="bv">2</span></div></td><td class="n d good">−2</td></tr>
       <tr><td class="tn">Bác sĩ Vaccine</td><td class="bars"><div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:6.9%"></div></div><span class="bv">2</span></div><div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:0.0%"></div></div><span class="bv">0</span></div></td><td class="n d good">−2</td></tr>
       <tr><td class="tn">Sales Vaccine</td><td class="bars"><div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:3.4%"></div></div><span class="bv">1</span></div><div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:0.0%"></div></div><span class="bv">0</span></div></td><td class="n d good">−1</td></tr>
       <tr><td class="tn">Bác sĩ 247</td><td class="bars"><div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:0.0%"></div></div><span class="bv">0</span></div><div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:10.3%"></div></div><span class="bv">3</span></div></td><td class="n d bad">+3</td></tr>
-      <tr class="tot"><td class="tn">Tổng</td><td class="bars"><span class="tv">62 → 41</span></td><td class="n d good">−21</td></tr>
+      <tr class="tot"><td class="tn">Tổng</td><td class="bars"><span class="tv">58 → 39</span></td><td class="n d good">−19</td></tr>
       </tbody>
     </table>
   </div>
@@ -159,7 +159,7 @@ body.present .nav{opacity:.35}
 <div class="meta"><span class="num">04 / 05</span></div></section>
 <section class="slide" id="s5" data-slide="5">
 <div class="eyebrow">05 · Đội nhận cuối</div>
-<h1 class="at">Sau điều chỉnh chuyển line, DSCM nhận cuối giảm <em>38,7% → 26,5%</em> (−28 phiên chat); Bác sĩ 247 và Sales Thuốc nhận thêm</h1>
+<h1 class="at">Sau điều chỉnh chuyển line, DSCM nhận cuối giảm <em>38,8% → 27,0%</em> (−26 phiên chat); Bác sĩ 247 và Sales Thuốc nhận thêm</h1>
 <div class="row" style="flex:1;min-height:0">
   <div class="col" style="width:330px">
     <div class="card" style="flex:1">
@@ -168,44 +168,44 @@ body.present .nav{opacity:.35}
         <li><b>Huấn luyện Bác sĩ 247</b> (BS247).</li>
         <li><b>Quy tắc chuyển line phù hợp cho Sales Thuốc</b>.</li>
       </ul>
-      <div class="body" style="margin-top:auto">Kết quả: DSCM nhận cuối ít hơn 28 phiên chat; Bác sĩ 247 nhiều hơn 20 và Sales Thuốc nhiều hơn 11. Không còn phiên chat nào không có line.</div>
+      <div class="body" style="margin-top:auto">Kết quả: DSCM nhận cuối ít hơn 26 phiên chat; Bác sĩ 247 nhiều hơn 20 và Sales Thuốc nhiều hơn 9. Không còn phiên chat nào không có line.</div>
     </div>
     <div class="card statcard">
       <div class="clabel">DSCM nhận cuối</div>
-      <div class="stat-pair"><span class="from">82</span><span class="arr">→</span><span class="stat">54</span></div>
+      <div class="stat-pair"><span class="from">80</span><span class="arr">→</span><span class="stat">54</span></div>
       <div class="body">phiên chat · giảm rõ rệt, không phải dao động ngẫu nhiên</div>
     </div>
   </div>
   <div class="col" style="flex:1;min-width:0">
-    <div class="clabel">Tỷ trọng đội nhận cuối trên phiên chat ban ngày (GĐ1: 212, GĐ2: 204); trong ngoặc là số phiên chat</div>
+    <div class="clabel">Tỷ trọng đội nhận cuối trên phiên chat ban ngày (GĐ1: 206, GĐ2: 200); trong ngoặc là số phiên chat</div>
     <table class="t3">
       <thead><tr><th>Đội</th><th class="bars">Tỷ trọng</th><th class="n">Chênh</th></tr></thead>
       <tbody><tr class="hl"><td class="tn">DSCM</td>
       <td class="bars">
-        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:86.0%"></div></div><span class="bv">38,7% <i>(82)</i></span></div>
-        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:58.8%"></div></div><span class="bv">26,5% <i>(54)</i></span></div>
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:86.3%"></div></div><span class="bv">38,8% <i>(80)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:60.0%"></div></div><span class="bv">27,0% <i>(54)</i></span></div>
       </td>
-      <td class="n d">−12,2 điểm %<br><span class="sub">−28 phiên chat</span></td></tr><tr class="hl"><td class="tn">Bác sĩ 247</td>
+      <td class="n d">−11,8 điểm %<br><span class="sub">−26 phiên chat</span></td></tr><tr class="hl"><td class="tn">Bác sĩ 247</td>
       <td class="bars">
-        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:55.6%"></div></div><span class="bv">25,0% <i>(53)</i></span></div>
-        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:79.5%"></div></div><span class="bv">35,8% <i>(73)</i></span></div>
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:57.2%"></div></div><span class="bv">25,7% <i>(53)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:81.1%"></div></div><span class="bv">36,5% <i>(73)</i></span></div>
       </td>
       <td class="n d">+10,8 điểm %<br><span class="sub">+20 phiên chat</span></td></tr><tr class="hl"><td class="tn">Sales Thuốc</td>
       <td class="bars">
-        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:55.6%"></div></div><span class="bv">25,0% <i>(53)</i></span></div>
-        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:69.7%"></div></div><span class="bv">31,4% <i>(64)</i></span></div>
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:55.0%"></div></div><span class="bv">24,8% <i>(51)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:66.7%"></div></div><span class="bv">30,0% <i>(60)</i></span></div>
       </td>
-      <td class="n d">+6,4 điểm %<br><span class="sub">+11 phiên chat</span></td></tr><tr class=""><td class="tn">247</td>
+      <td class="n d">+5,2 điểm %<br><span class="sub">+9 phiên chat</span></td></tr><tr class=""><td class="tn">247</td>
       <td class="bars">
-        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:11.5%"></div></div><span class="bv">5,2% <i>(11)</i></span></div>
-        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:7.6%"></div></div><span class="bv">3,4% <i>(7)</i></span></div>
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:9.7%"></div></div><span class="bv">4,4% <i>(9)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:7.8%"></div></div><span class="bv">3,5% <i>(7)</i></span></div>
       </td>
-      <td class="n d">−1,8 điểm %<br><span class="sub">−4 phiên chat</span></td></tr><tr class=""><td class="tn">Khác (Vaccine, BS LAB)</td>
+      <td class="n d">−0,9 điểm %<br><span class="sub">−2 phiên chat</span></td></tr><tr class=""><td class="tn">Khác (Vaccine, BS LAB)</td>
       <td class="bars">
-        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:13.6%"></div></div><span class="bv">6,1% <i>(13)</i></span></div>
-        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:6.5%"></div></div><span class="bv">2,9% <i>(6)</i></span></div>
+        <div class="brow"><span class="blab">GĐ1</span><div class="track"><div class="bar a" style="width:14.0%"></div></div><span class="bv">6,3% <i>(13)</i></span></div>
+        <div class="brow"><span class="blab">GĐ2</span><div class="track"><div class="bar b" style="width:6.7%"></div></div><span class="bv">3,0% <i>(6)</i></span></div>
       </td>
-      <td class="n d">−3,2 điểm %<br><span class="sub">−7 phiên chat</span></td></tr></tbody>
+      <td class="n d">−3,3 điểm %<br><span class="sub">−7 phiên chat</span></td></tr></tbody>
     </table>
   </div>
 </div><div class="meta"><span class="num">05 / 05</span></div></section>
